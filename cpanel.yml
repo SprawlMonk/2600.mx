@@ -2,5 +2,7 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/qqww5lnf42gp/public_html
-    - /bin/cp public_html/home.html $DEPLOYPATH/home.html
-    - /bin/cp public_html/css/style.css $DEPLOYPATH/css/style.css
+    - /bin/mkdir -p $DEPLOYPATH/css $DEPLOYPATH/img
+    - /bin/cp public_html/index.html $DEPLOYPATH/
+    - /bin/cp public_html/css/style.css $DEPLOYPATH/css/
+    - /bin/cp public_html/img/2600CDMX-logo.png $DEPLOYPATH/img/

@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    background-color: black;
+    color: lime;
+    font-family: sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+}
+
+header img {
+    background-color: green;
+    border-radius: 50%;
+    padding: 25px;
+    width: 150px;
+    height: auto;
+}
+
+main {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+blockquote {
+    margin: 0;
+}
+
+blockquote p {
+    font-weight: bolder;
+    font-size: clamp(1.1rem, 2.5vw, 1.8rem);
+    line-height: 1.4;
+    text-align: center;
+    padding: 15px 0;
+    margin: 0;
+}
+
+.author {
+    text-align: right;
+    font-size: 1.1rem;
+    padding: 15px 0 40px;
+}
+
+.credit {
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 25px;
+    margin: 0;
+}
